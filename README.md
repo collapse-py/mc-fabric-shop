@@ -84,7 +84,7 @@ From here, you can change the default starting balances, currency symbols, and d
   },
   "redis": {
     "enabled": true,
-    "host": "192.168.66.5",
+    "host": "http://localhost/",
     "port": 6379,
     "password": "collapse",
     "channel": "balance",
