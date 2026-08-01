@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "savs-common-economy",
+	"version": "${version}",
+	"name": "Savs Common Economy",
+	"description": "A comprehensive economy mod for Minecraft 26.2, featuring physical currency, bank notes, chest shops, and cross-server synchronization.",
+	"authors": [
+		"xSaVageAU"
+	],
+	"contact": {
+		"homepage": "https://github.com/xSaVageAU/Savs-Common-Economy",
+		"sources": "https://github.com/xSaVageAU/Savs-Common-Economy"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/savs-common-economy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"savage.commoneconomy.SavsCommonEconomy"
+		]
+	},
+	"mixins": [
+		"savs-common-economy.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
