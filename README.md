@@ -63,7 +63,7 @@ From here, you can change the default starting balances, currency symbols, and d
   "enableLeftClickShopCreation": true,
   "storage": {
     "type": "MYSQL",
-    "host": "192.168.66.5",
+    "host": "localhost",
     "port": 3306,
     "database": "savs_economy",
     "user": "root",
@@ -84,7 +84,7 @@ From here, you can change the default starting balances, currency symbols, and d
   },
   "redis": {
     "enabled": true,
-    "host": "http://localhost/",
+    "host": "localhost",
     "port": 6379,
     "password": "collapse",
     "channel": "balance",
